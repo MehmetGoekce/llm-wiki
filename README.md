@@ -346,11 +346,11 @@ No system is perfect. Some things to know:
 
 ## Privacy
 
-llm-wiki has no backend and collects nothing. It is a skill and a few shell scripts that run inside your own Claude Code session.
+llm-wiki has no backend and collects nothing. It is a single skill, written in Markdown, that runs inside your own Claude Code session. It ships no scripts or executables; to read and write files and to make local git commits it uses Claude Code's own tools.
 
 - Wiki pages, the access log and `llm-wiki.yml` are written to your local Logseq graph or Obsidian vault and stay there. Whatever you ingest ends up in those files, including names or contact details if the source contains them.
 - If you set `memory_path`, the skill also reads your local Claude Code memory directory: `query` may consult it, `lint` reports rules that are due for a check, and `prune --l1` classifies, updates, moves or deletes memory files, each one only after you confirm it. `lint` never prints the content of a memory file. Without `memory_path` the skill does not touch that directory.
-- The skill and the scripts send nothing to the author or to any third party. There is no telemetry.
+- The skill sends nothing to the author or to any third party. There is no telemetry.
 - The only network access is the page fetch that `ingest` makes when you pass a URL as the source.
 - Commits are local. Nothing is pushed unless you push your wiki yourself.
 - Claude reads the content you work with in order to do the work. That processing is covered by your own Claude plan and Anthropic's terms, not by this plugin.

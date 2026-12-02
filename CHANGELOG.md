@@ -7,6 +7,15 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [1.8.5] - 2026-12-02
+
+### Fixed
+
+- The README's Privacy section still described the plugin as "a skill and a few shell scripts";
+  the scripts were removed in 1.8.0. It now says the plugin is a single Markdown skill that ships
+  no scripts and uses Claude Code's own tools, also for local git commits. No change to the
+  plugin's behavior.
+
 ## [1.8.4] - 2026-12-02
 
 The plugin directory refused v1.8.3: without Verified status it no longer accepts files named
