@@ -55,9 +55,10 @@ Example: `feat: add /llm-wiki export command for PDF generation`
 
 1. Add the release to `CHANGELOG.md`.
 2. Set `version` in `.claude-plugin/plugin.json` to the same version. Plugin users stay on the old version until this value changes.
-3. Run `claude plugin validate . --strict`, and check the directory file policy (plugin.md REQ-835-836). Both commands must print nothing:
+3. Run `claude plugin validate . --strict`, and check the directory file policy (plugin.md REQ-835-836). The three commands must print nothing:
    `for f in $(git ls-files); do [ "$(head -c2 "$f")" = '#!' ] && echo "$f"; done`
    `git ls-files | grep -vE '\.(md|txt|json|ya?ml|png|jpe?g|gif|webp|ico)$' | grep -vxE 'LICENSE|\.gitignore'`
+   `git ls-files | grep -iE '(^|/)(CLAUDE(\.local)?|AGENTS)\.md$|\.claude/rules/'`
 4. Merge, tag the merge commit, create the GitHub release from the tag.
 
 ## Questions?

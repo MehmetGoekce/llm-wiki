@@ -7,6 +7,17 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [1.8.4] - 2026-12-02
+
+The plugin directory refused v1.8.3: without Verified status it no longer accepts files named
+`CLAUDE.md`, `CLAUDE.local.md` or `AGENTS.md`, or files in a `.claude/rules` folder.
+
+### Changed
+
+- `openspec/AGENTS.md` is now `openspec/agent-instructions.md`, with the same content, and the
+  release steps in CONTRIBUTING check for these file names. No change
+  to the plugin's behavior.
+
 ## [1.8.3] - 2026-12-02
 
 The plugin directory refused v1.8.2 because its display name, «LLM Wiki», matches the listing of
