@@ -7,6 +7,16 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [1.8.3] - 2026-12-02
+
+The plugin directory refused v1.8.2 because its display name, «LLM Wiki», matches the listing of
+another organization's plugin.
+
+### Changed
+
+- The plugin's display name is now «LLM Wiki for Logseq and Obsidian». The plugin name
+  `llm-wiki` and the `/llm-wiki` command stay the same. No change to the plugin's behavior.
+
 ## [1.8.2] - 2026-11-23
 
 The plugin directory's policy check flagged v1.8.1 for a download-and-run command in the README,
